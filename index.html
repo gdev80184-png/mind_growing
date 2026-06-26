@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shipping Address</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      padding: 2rem;
+    }
+
+    .form-container {
+      border: 1px solid #000;
+      padding: 1.5rem 2rem;
+      max-width: 500px;
+      width: 100%;
+    }
+
+    h2 {
+      font-size: 20px;
+      margin-bottom: 1rem;
+    }
+
+    .form-group {
+      display: flex;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+
+    label {
+      font-weight: bold;
+      min-width: 130px;
+    }
+
+    input[type="text"],
+    select {
+      border: 1px solid #999;
+      padding: 4px 6px;
+      font-size: 14px;
+    }
+
+    .full-width input {
+      width: 250px;
+    }
+
+    .state-zip {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .state-zip select {
+      width: 80px;
+    }
+
+    .state-zip input {
+      width: 80px;
+    }
+
+    .country-group select {
+      width: 180px;
+    }
+
+    button {
+      margin-top: 1rem;
+      padding: 4px 16px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="form-container">
+    <h2>Shipping Address</h2>
+
+    <div class="form-group full-width">
+      <label>Name:</label>
+      <input type="text" name="name" />
+    </div>
+
+    <div class="form-group full-width">
+      <label>Address Line 1:</label>
+      <input type="text" name="address1" />
+    </div>
+
+    <div class="form-group full-width">
+      <label>Address Line 2:</label>
+      <input type="text" name="address2" />
+    </div>
+
+    <div class="form-group full-width">
+      <label>City:</label>
+      <input type="text" name="city" />
+    </div>
+
+    <div class="form-group">
+      <label>State:</label>
+      <div class="state-zip">
+        <select name="state">
+          <option value=""></option>
+          <option>CA</option>
+          <option>NY</option>
+          <option>TX</option>
+          <option>banaadir</option>
+          <!-- Add more states -->
+        </select>
+        <label>Zip:</label>
+        <input type="text" name="zip" maxlength="10" />
+      </div>
+    </div>
+
+    <div class="form-group country-group">
+      <label>Country:</label>
+      <select name="country">
+        <option selected>United States</option>
+        <option>Canada</option>
+        <option>United Kingdom</option>
+        <option>soomalia</option>
+        <!-- Add more countries -->
+      </select>
+    </div>
+
+    <button type="button" onclick="submitForm()">Continue</button>
+  </div>
+
+  <script>
+    function submitForm() {
+      alert("Form submitted!");
+      // Here you would send data to a server
+    }
+  </script>
+
+</body>
+</html>
